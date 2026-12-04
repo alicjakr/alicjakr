@@ -44,5 +44,5 @@
 
 
 ## 🎯  Project Goals
-🏁 Simulation program related to sports car performace - in progress
+🏁 F1 2018 ideal lap time simulator, physics-based - in progress
 
